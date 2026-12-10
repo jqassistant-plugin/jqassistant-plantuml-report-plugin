@@ -25,8 +25,10 @@ import org.mockito.junit.jupiter.MockitoExtension;
 
 import static com.buschmais.jqassistant.core.report.api.ReportHelper.toColumn;
 import static com.buschmais.jqassistant.core.report.api.ReportHelper.toRow;
+import static com.buschmais.jqassistant.core.report.api.model.Result.Status.SUCCESS;
 import static java.util.Arrays.asList;
 import static java.util.Collections.singletonList;
+import static java.util.Optional.empty;
 import static org.hamcrest.CoreMatchers.containsString;
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.mockito.Mockito.doReturn;
@@ -96,7 +98,7 @@ class SequenceDiagramRendererTest {
         row1.put("sequence", toColumn(asList(p1, m1, p2)));
         Map<String, Column<?>> row2 = new HashMap<>();
         row2.put("sequence", toColumn(asList(p1, m1, p2, m2, p3)));
-        List<Row> rows = asList(toRow(CONCEPT, row1), toRow(CONCEPT, row2));
+        List<Row> rows = asList(toRow(CONCEPT, row1, SUCCESS, empty()), toRow(CONCEPT, row2, SUCCESS, empty()));
         return Result.builder().columnNames(singletonList("sequence")).rows(rows).build();
     }
 
@@ -107,7 +109,7 @@ class SequenceDiagramRendererTest {
         Map<String, Column<?>> row2 = new HashMap<>();
         row2.put("participants", toColumn(asList(p1, p2, p3)));
         row2.put("messages", toColumn(asList(m1, m2)));
-        List<Row> rows = asList(toRow(CONCEPT, row1), toRow(CONCEPT, row2));
+        List<Row> rows = asList(toRow(CONCEPT, row1, SUCCESS, empty()), toRow(CONCEPT, row2, SUCCESS, empty()));
         return Result.builder().columnNames(asList("participants", "messages")).rows(rows).build();
     }
 

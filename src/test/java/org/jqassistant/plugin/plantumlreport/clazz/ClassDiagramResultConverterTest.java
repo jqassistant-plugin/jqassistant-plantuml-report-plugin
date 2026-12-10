@@ -24,7 +24,9 @@ import org.mockito.junit.jupiter.MockitoExtension;
 
 import static com.buschmais.jqassistant.core.report.api.ReportHelper.toColumn;
 import static com.buschmais.jqassistant.core.report.api.ReportHelper.toRow;
+import static com.buschmais.jqassistant.core.report.api.model.Result.Status.SUCCESS;
 import static java.util.Arrays.asList;
+import static java.util.Optional.empty;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
@@ -37,7 +39,9 @@ class ClassDiagramResultConverterTest {
     private static final String MEMBER = "member";
     private static final String RELATION = "relation";
 
-    private static final Concept CONCEPT = Concept.builder().id("test").build();
+    private static final Concept CONCEPT = Concept.builder()
+        .id("test")
+        .build();
 
     @Mock
     private SubGraphFactory subGraphFactory;
@@ -64,37 +68,50 @@ class ClassDiagramResultConverterTest {
     @Test
     void convert() throws ReportException {
         // given
-        doReturn(null).when(subGraphFactory).toIdentifiable(null);
+        doReturn(null).when(subGraphFactory)
+            .toIdentifiable(null);
         PackageDescriptor rootPackage = mock(PackageDescriptor.class);
         Node rootPackageNode = SubGraphTestHelper.getNode(1, "root");
-        doReturn(rootPackageNode).when(subGraphFactory).toIdentifiable(rootPackage);
+        doReturn(rootPackageNode).when(subGraphFactory)
+            .toIdentifiable(rootPackage);
 
         PackageDescriptor childPackage = mock(PackageDescriptor.class);
-        doReturn(new HashSet<>(asList(rootPackage))).when(childPackage).getParents();
+        doReturn(new HashSet<>(asList(rootPackage))).when(childPackage)
+            .getParents();
 
         ClassTypeDescriptor type = mock(ClassTypeDescriptor.class);
         Node typeNode = SubGraphTestHelper.getNode(3, "root.child.Type");
-        doReturn(new HashSet<>(asList(childPackage))).when(type).getParents();
-        doReturn(typeNode).when(subGraphFactory).toIdentifiable(type);
+        doReturn(new HashSet<>(asList(childPackage))).when(type)
+            .getParents();
+        doReturn(typeNode).when(subGraphFactory)
+            .toIdentifiable(type);
 
         ClassTypeDescriptor superType = mock(ClassTypeDescriptor.class);
         Node superTypeNode = SubGraphTestHelper.getNode(4, "root.child.SuperType");
-        doReturn(new HashSet<>(asList(childPackage))).when(superType).getParents();
-        doReturn(superTypeNode).when(subGraphFactory).toIdentifiable(superType);
+        doReturn(new HashSet<>(asList(childPackage))).when(superType)
+            .getParents();
+        doReturn(superTypeNode).when(subGraphFactory)
+            .toIdentifiable(superType);
 
         FieldDescriptor field = mock(FieldDescriptor.class);
-        doReturn(type).when(field).getDeclaringType();
+        doReturn(type).when(field)
+            .getDeclaringType();
         Node fieldNode = SubGraphTestHelper.getNode(5, "field");
-        doReturn(fieldNode).when(subGraphFactory).toIdentifiable(field);
+        doReturn(fieldNode).when(subGraphFactory)
+            .toIdentifiable(field);
 
         CompositeObject relation = mock(CompositeObject.class);
         Relationship extendsRelation = SubGraphTestHelper.getRelationship(1, typeNode, "EXTENDS", superTypeNode);
-        doReturn(extendsRelation).when(subGraphFactory).toIdentifiable(relation);
+        doReturn(extendsRelation).when(subGraphFactory)
+            .toIdentifiable(relation);
 
         List<Row> rows = new ArrayList<>();
         addRow(rootPackage, type, field, relation, rows);
         addRow(rootPackage, superType, null, null, rows);
-        Result<ExecutableRule> result = Result.builder().columnNames(asList(PACKAGE, TYPE, MEMBER, RELATION)).rows(rows).build();
+        Result<ExecutableRule> result = Result.builder()
+            .columnNames(asList(PACKAGE, TYPE, MEMBER, RELATION))
+            .rows(rows)
+            .build();
 
         // when
         ClassDiagramResult classDiagramResult = converter.convert(result);
@@ -125,22 +142,28 @@ class ClassDiagramResultConverterTest {
         // given
         PackageDescriptor rootPackage = mock(PackageDescriptor.class);
         Node rootPackageNode = SubGraphTestHelper.getNode(1, "root");
-        doReturn(rootPackageNode).when(subGraphFactory).toIdentifiable(rootPackage);
+        doReturn(rootPackageNode).when(subGraphFactory)
+            .toIdentifiable(rootPackage);
 
         PackageDescriptor subPackage = mock(PackageDescriptor.class);
         Node subPackageNode = SubGraphTestHelper.getNode(2, "sub");
-        doReturn(subPackageNode).when(subGraphFactory).toIdentifiable(subPackage);
+        doReturn(subPackageNode).when(subGraphFactory)
+            .toIdentifiable(subPackage);
 
         Descriptor contains = mock(Descriptor.class);
         Relationship containsRelationship = SubGraphTestHelper.getRelationship(1, rootPackageNode, "CONTAINS", subPackageNode);
-        doReturn(containsRelationship).when(subGraphFactory).toIdentifiable(contains);
+        doReturn(containsRelationship).when(subGraphFactory)
+            .toIdentifiable(contains);
 
         List<Row> rows = new ArrayList<>();
-        Map<String,Column<?>> columns = new HashMap<>();
+        Map<String, Column<?>> columns = new HashMap<>();
         columns.put(PACKAGE, toColumn(asList(rootPackage, subPackage)));
         columns.put(RELATION, toColumn(asList(contains)));
-        rows.add(toRow(CONCEPT, columns));
-        Result<ExecutableRule> result = Result.builder().columnNames(asList(PACKAGE)).rows(rows).build();
+        rows.add(toRow(CONCEPT, columns, SUCCESS, empty()));
+        Result<ExecutableRule> result = Result.builder()
+            .columnNames(asList(PACKAGE))
+            .rows(rows)
+            .build();
 
         // when
         ClassDiagramResult classDiagramResult = converter.convert(result);
@@ -151,12 +174,12 @@ class ClassDiagramResultConverterTest {
     }
 
     private void addRow(PackageDescriptor packageDescriptor, ClassTypeDescriptor typeDescriptor, MemberDescriptor memberDescriptor,
-            CompositeObject relationship, List<Row> rows) {
+        CompositeObject relationship, List<Row> rows) {
         Map<String, Column<?>> columns = new HashMap<>();
         columns.put(PACKAGE, toColumn(packageDescriptor));
         columns.put(TYPE, toColumn(typeDescriptor));
         columns.put(MEMBER, toColumn(memberDescriptor));
         columns.put(RELATION, toColumn(relationship));
-        rows.add(toRow(CONCEPT, columns));
+        rows.add(toRow(CONCEPT, columns, SUCCESS, empty()));
     }
 }
