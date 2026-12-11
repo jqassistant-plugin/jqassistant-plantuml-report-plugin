@@ -1,23 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<jqassistant-report xmlns="http://schema.jqassistant.org/report/v2.9">
+<jqassistant-report xmlns="http://schema.jqassistant.org/report/v2.10">
   <context>
     <build>
       <name>jQAssistant PlantUML Report Plugin</name>
-      <timestamp>2026-12-01T13:10:01.215Z</timestamp>
+      <timestamp>2026-12-11T07:29:26.14Z</timestamp>
       <properties></properties>
     </build>
   </context>
-  <group id="jqassistant-plugin:Default" date="2026-12-01T13:10:27">
-    <group id="jqassistant-plugin-maven:Default" date="2026-12-01T13:10:27">
+  <group id="jqassistant-plugin:Default" date="2026-12-11T07:29:51">
+    <group id="jqassistant-plugin-maven:Default" date="2026-12-11T07:29:51">
       <constraint id="jqassistant-plugin-maven:GroupId">
         <description>The groupId for jQAssistant plugin Maven projects must follow the pattern 'org.jqassistant.plugin.&lt;project&gt;'.</description>
         <verificationResult>
           <success>true</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="2">major</severity>
-        <duration>123</duration>
+        <duration>115</duration>
       </constraint>
       <concept id="jqassistant-plugin-maven:ParentProject" abstract="false">
         <description>Labels all Maven projects which declare "org.jqassistant.plugin:parent" as parent module with "Parent".</description>
@@ -29,31 +30,34 @@
             <row key="0ded4b8295d08ebb47840db3ab9b3e64e2c92058cb652b681b37c9e6b4820e88">
               <column name="parent">
                 <element language="Generic">Named</element>
-                <source fileName="/home/runner/work/jqassistant-plantuml-report-plugin/jqassistant-plantuml-report-plugin"></source>
+                <source path="" fileName="/"></source>
                 <value>jQAssistant PlantUML Report Plugin</value>
               </column>
+              <status level="2">success</status>
             </row>
           </rows>
         </result>
         <verificationResult>
           <success>true</success>
           <rowCount>1</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="4">info</severity>
-        <duration>94</duration>
+        <duration>135</duration>
       </concept>
       <constraint id="jqassistant-plugin-maven:MavenModulesMustUseParentGroupId">
         <description>All Maven projects must define the same groupId as the parent of the plugin project.</description>
         <verificationResult>
           <success>true</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="2">major</severity>
-        <duration>58</duration>
+        <duration>86</duration>
         <required-concept id="jqassistant-plugin-maven:ParentProject">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
       </constraint>
       <constraint id="jqassistant-plugin-maven:ParentProjectMustDefineDeveloper">
@@ -61,12 +65,13 @@
         <verificationResult>
           <success>true</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="2">major</severity>
-        <duration>60</duration>
+        <duration>82</duration>
         <required-concept id="jqassistant-plugin-maven:ParentProject">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
       </constraint>
       <constraint id="jqassistant-plugin-maven:ParentProjectMustDefineScmSection">
@@ -74,12 +79,13 @@
         <verificationResult>
           <success>true</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="2">major</severity>
-        <duration>77</duration>
+        <duration>110</duration>
         <required-concept id="jqassistant-plugin-maven:ParentProject">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
       </constraint>
       <constraint id="jqassistant-plugin-maven:ParentProjectMustDefineUrl">
@@ -87,27 +93,54 @@
         <verificationResult>
           <success>true</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="2">major</severity>
-        <duration>147</duration>
+        <duration>207</duration>
         <required-concept id="jqassistant-plugin-maven:ParentProject">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
       </constraint>
-      <duration>780</duration>
+      <duration>949</duration>
     </group>
-    <group id="jqassistant-plugin-test:Default" date="2026-12-01T13:10:27">
-      <concept id="junit5:ParameterizedTestMethod" abstract="false">
-        <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.ParameterizedTest") and
-labels them with "Test", "Parameterized", and "Junit5".</description>
+    <group id="jqassistant-plugin-test:Default" date="2026-12-11T07:29:52">
+      <concept id="junit3:TestClass" abstract="false">
+        <description>Labels all non-abstract classes extending from junit.framework.TestCase "Test" and "Junit3".</description>
         <verificationResult>
           <success>false</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="4">info</severity>
-        <duration>48</duration>
+        <duration>137</duration>
+      </concept>
+      <concept id="junit3:TestMethod" abstract="false">
+        <description>Labels all test methods declared by a test class with "Test" and "Junit3".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>83</duration>
+        <required-concept id="junit3:TestClass">
+          <status level="2">success</status>
+        </required-concept>
+      </concept>
+      <concept id="junit4:TestMethod" abstract="false">
+        <description>Finds all test methods (i.e. annotated with "@org.junit.Test") and labels them with "Test" and
+            "Junit4".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>58</duration>
       </concept>
       <concept id="junit5:TestMethod" abstract="false">
         <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.Test") and
@@ -117,242 +150,256 @@ labels them with "Test" and "Junit5".</description>
             <column>Test</column>
           </columns>
           <rows count="24">
-            <row key="c1e3178e037b4bcb276265798ad412da655c7ec09ab36ff19abb2160730d566b">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="106" endLine="107">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void methods()</value>
-              </column>
-            </row>
-            <row key="58a4f509dc2b061d6b745e8b9f383abf8982918e52cc1ed595850d6a93b0e513">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java" startLine="87" endLine="101">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void extraCharacters()</value>
-              </column>
-            </row>
-            <row key="11ef4440272c607ca63aadee23054c01ca5395369803d0da5961c2a3c1805963">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" startLine="45" endLine="46">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void renderDiagramEmptyFormat()</value>
-              </column>
-            </row>
             <row key="3ec05ddd4e82d397b4c8ca90f0fc93bea2724c9c61fc4c8800a5689add5b2751">
               <column name="Test">
                 <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" startLine="30" endLine="33">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" startLine="30" endLine="33">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>void renderDiagramAsPng()</value>
               </column>
-            </row>
-            <row key="548aad1b23624a310c5d551fd763d5168f9ebe1a14765d20da461491cc99e7cb">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" startLine="50" endLine="51">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void renderDiagramUnknownFormat()</value>
-              </column>
-            </row>
-            <row key="66c6686c22ff05aa9ecd112786f4806c2d7c200e55d52ca4563caca0bdbf45cc">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="122" endLine="139">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void fieldAssociation()</value>
-              </column>
-            </row>
-            <row key="9df1fb81613079fda0fa92e8873c952d71f46fb4d13c5441cd9e3b5e50a93f79">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="60" endLine="77">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void packageMembers()</value>
-              </column>
-            </row>
-            <row key="8f6e43e68a005abee0b6c4adda7855095afdb5dfb6145a0e28cf6f5b236f5ea3">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramResultConverterTest.java" startLine="67" endLine="121">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void convert()</value>
-              </column>
-            </row>
-            <row key="4e7a85eaf010600758c6379b5c7ad574242dafb65fb40e55061c66060c07af2e">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" startLine="37" endLine="38">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void unsupportedRenderer()</value>
-              </column>
-            </row>
-            <row key="fdcf143b177b37eeb10037c6ee6a3390b600d215ab96884dc6e2ea461b9e8425">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/sequence/SequenceDiagramRendererTest.java" startLine="76" endLine="77">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void sequenceDiagramFromSequence()</value>
-              </column>
+              <status level="2">success</status>
             </row>
             <row key="8b2d6daf11488f440d5433da706311d9f24968372c71d7a4cde0cb67819cbdf3">
               <column name="Test">
                 <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" startLine="19" endLine="21">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" startLine="19" endLine="21">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>void smetana()</value>
               </column>
+              <status level="2">success</status>
             </row>
             <row key="0bfd1553d9ef58c0b3fbd32bcfd9c3a54a6f0c5132593884510fdaaa8e521b1f">
               <column name="Test">
                 <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramResultConverterTest.java" startLine="126" endLine="151">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramResultConverterTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramResultConverterTest.java" startLine="143" endLine="174">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>void convertIterable()</value>
               </column>
+              <status level="2">success</status>
             </row>
             <row key="3b517f9556f7a7529fa40b850c1f0f05cc611082d3814a7e47de45b3d914b2b0">
               <column name="Test">
                 <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" startLine="14" endLine="15">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" startLine="14" endLine="15">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>void detect()</value>
               </column>
-            </row>
-            <row key="b4fdb7c1ccbfe20547faeebde71d1041e82bb723eae44b4d6cd332dd2807bb31">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" startLine="25" endLine="27">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void elk()</value>
-              </column>
-            </row>
-            <row key="3da477e00a979bcc336658051e682a92ffa83231df6c239e6027b500fd6d022a">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="81" endLine="97">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void classModifiers()</value>
-              </column>
-            </row>
-            <row key="11f5d1b3b6f92443f6a7fd693e480c78499703ef689bc581e1bb3d53845580d5">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/sequence/SequenceDiagramRendererTest.java" startLine="81" endLine="82">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void sequenceDiagramFromParticipantsAndMessages()</value>
-              </column>
-            </row>
-            <row key="e1eb125ad176dc92252e45e84e1eefdcf4449ac170fab5a15747bd2cdca457a2">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" startLine="31" endLine="33">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void graphviz()</value>
-              </column>
+              <status level="2">success</status>
             </row>
             <row key="8d0538cc27243b470e8ac0d389f8afd6989773bcf70e74cc0871aa64a3449ee6">
               <column name="Test">
                 <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="143" endLine="162">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="143" endLine="162">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>void relations()</value>
               </column>
-            </row>
-            <row key="e77bba84a2b3674ca04d8b49714a472986da78de0baa2fdc2f1c5c71a92404bd">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java" startLine="58" endLine="83">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void componentDiagramInFolder()</value>
-              </column>
-            </row>
-            <row key="05a6f3e52cb797b5d69d70ad19941f7c39a3a117fea7e12c62a3c97bdf16fe4e">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="101" endLine="102">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void fields()</value>
-              </column>
-            </row>
-            <row key="c606922c64999a4b97b7fbf95ef096e3066a0576e6f30ca4cc32cfb6e7ab4891">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java" startLine="44" endLine="54">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void componentDiagram()</value>
-              </column>
-            </row>
-            <row key="93e0fa2c6741c868ede9df4772759cd7c233b5dd0a376768d1081ba18151fa83">
-              <column name="Test">
-                <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="111" endLine="118">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
-                </source>
-                <value>void abstractMethod()</value>
-              </column>
+              <status level="2">success</status>
             </row>
             <row key="7e9787cf1edafcd9a0a301867a28e0784aa39f6249d53e3b1798dfb42c3cec32">
               <column name="Test">
                 <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" startLine="37" endLine="41">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" startLine="37" endLine="41">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>void renderDiagramDefaultFormat()</value>
               </column>
+              <status level="2">success</status>
+            </row>
+            <row key="93e0fa2c6741c868ede9df4772759cd7c233b5dd0a376768d1081ba18151fa83">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="111" endLine="118">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void abstractMethod()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="11ef4440272c607ca63aadee23054c01ca5395369803d0da5961c2a3c1805963">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" startLine="45" endLine="46">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void renderDiagramEmptyFormat()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="e1eb125ad176dc92252e45e84e1eefdcf4449ac170fab5a15747bd2cdca457a2">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" startLine="31" endLine="33">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void graphviz()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="9df1fb81613079fda0fa92e8873c952d71f46fb4d13c5441cd9e3b5e50a93f79">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="60" endLine="77">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void packageMembers()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="c606922c64999a4b97b7fbf95ef096e3066a0576e6f30ca4cc32cfb6e7ab4891">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java" startLine="44" endLine="54">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void componentDiagram()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="11f5d1b3b6f92443f6a7fd693e480c78499703ef689bc581e1bb3d53845580d5">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/sequence/SequenceDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/sequence/SequenceDiagramRendererTest.java" startLine="83" endLine="84">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void sequenceDiagramFromParticipantsAndMessages()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="58a4f509dc2b061d6b745e8b9f383abf8982918e52cc1ed595850d6a93b0e513">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java" startLine="87" endLine="101">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void extraCharacters()</value>
+              </column>
+              <status level="2">success</status>
             </row>
             <row key="8ebdb7e9600599d5c9b68ece927d5c8427021f83641d9ee35c1479eafcfee681">
               <column name="Test">
                 <element language="Java">Method</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" startLine="23" endLine="26">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" startLine="23" endLine="26">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>void renderDiagramAsSvg()</value>
               </column>
+              <status level="2">success</status>
+            </row>
+            <row key="b4fdb7c1ccbfe20547faeebde71d1041e82bb723eae44b4d6cd332dd2807bb31">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" startLine="25" endLine="27">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void elk()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="8f6e43e68a005abee0b6c4adda7855095afdb5dfb6145a0e28cf6f5b236f5ea3">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramResultConverterTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramResultConverterTest.java" startLine="71" endLine="138">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void convert()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="c1e3178e037b4bcb276265798ad412da655c7ec09ab36ff19abb2160730d566b">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="106" endLine="107">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void methods()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="05a6f3e52cb797b5d69d70ad19941f7c39a3a117fea7e12c62a3c97bdf16fe4e">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="101" endLine="102">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void fields()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="548aad1b23624a310c5d551fd763d5168f9ebe1a14765d20da461491cc99e7cb">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" startLine="50" endLine="51">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void renderDiagramUnknownFormat()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="e77bba84a2b3674ca04d8b49714a472986da78de0baa2fdc2f1c5c71a92404bd">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java" startLine="58" endLine="83">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void componentDiagramInFolder()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="4e7a85eaf010600758c6379b5c7ad574242dafb65fb40e55061c66060c07af2e">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" startLine="37" endLine="38">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void unsupportedRenderer()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="3da477e00a979bcc336658051e682a92ffa83231df6c239e6027b500fd6d022a">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="81" endLine="97">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void classModifiers()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="66c6686c22ff05aa9ecd112786f4806c2d7c200e55d52ca4563caca0bdbf45cc">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" startLine="122" endLine="139">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void fieldAssociation()</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="fdcf143b177b37eeb10037c6ee6a3390b600d215ab96884dc6e2ea461b9e8425">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/sequence/SequenceDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/sequence/SequenceDiagramRendererTest.java" startLine="78" endLine="79">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void sequenceDiagramFromSequence()</value>
+              </column>
+              <status level="2">success</status>
             </row>
           </rows>
         </result>
         <verificationResult>
           <success>true</success>
           <rowCount>24</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="4">info</severity>
-        <duration>74</duration>
-      </concept>
-      <concept id="junit5:TestTemplateMethod" abstract="false">
-        <description>Labels all methods annotated by "@org.junit.jupiter.api.TestTemplate"
-with "Junit5", "Test" and "Template".</description>
-        <verificationResult>
-          <success>false</success>
-          <rowCount>0</rowCount>
-        </verificationResult>
-        <status>success</status>
-        <severity level="4">info</severity>
-        <duration>64</duration>
+        <duration>89</duration>
       </concept>
       <concept id="junit5:RepeatedTestMethod" abstract="false">
         <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.RepeatedTest") and
@@ -360,10 +407,194 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         <verificationResult>
           <success>false</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="4">info</severity>
-        <duration>38</duration>
+        <duration>56</duration>
+      </concept>
+      <concept id="junit5:ParameterizedTestMethod" abstract="false">
+        <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.ParameterizedTest") and
+labels them with "Test", "Parameterized", and "Junit5".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>51</duration>
+      </concept>
+      <concept id="junit5:TestTemplateMethod" abstract="false">
+        <description>Labels all methods annotated by "@org.junit.jupiter.api.TestTemplate"
+with "Junit5", "Test" and "Template".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>83</duration>
+      </concept>
+      <concept id="java:TestMethod" abstract="false">
+        <description>Java methods labeled with `Test` are considered to represent test methods (e.g. for unit or integration tests).</description>
+        <result>
+          <columns count="3" primary="Artifact">
+            <column>Artifact</column>
+            <column>TestClass</column>
+            <column>TestMethods</column>
+          </columns>
+          <rows count="6">
+            <row key="7f90b97d8c0486a32060173ae6ea860cd857d19fb64ed28bc8ec1ab985dab9ba">
+              <column name="Artifact">
+                <element language="Generic">Artifact</element>
+                <source path="target/test-classes" fileName="/target/test-classes"></source>
+                <value>org.jqassistant.plugin:jqassistant-plantuml-report-plugin:test-jar:tests:2.1.0-SNAPSHOT</value>
+              </column>
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.plantumlreport.ImageRendererTest</value>
+              </column>
+              <column name="TestMethods">
+                <value>5</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="2c854130e110450113c577dbb9a1e49e57e04c546e21b9d777f0c1ebd6f3aded">
+              <column name="Artifact">
+                <element language="Generic">Artifact</element>
+                <source path="target/test-classes" fileName="/target/test-classes"></source>
+                <value>org.jqassistant.plugin:jqassistant-plantuml-report-plugin:test-jar:tests:2.1.0-SNAPSHOT</value>
+              </column>
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.plantumlreport.RenderModeTest</value>
+              </column>
+              <column name="TestMethods">
+                <value>5</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="9950ad4d8d60ab6d7e3342606998d8b208cd0eb8798676ada510137bb5e9369e">
+              <column name="Artifact">
+                <element language="Generic">Artifact</element>
+                <source path="target/test-classes" fileName="/target/test-classes"></source>
+                <value>org.jqassistant.plugin:jqassistant-plantuml-report-plugin:test-jar:tests:2.1.0-SNAPSHOT</value>
+              </column>
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.plantumlreport.clazz.ClassDiagramRendererTest</value>
+              </column>
+              <column name="TestMethods">
+                <value>7</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="e0b314357f50238db57cc3fe9cd3031070958493b48dc007d423cced2323a1fd">
+              <column name="Artifact">
+                <element language="Generic">Artifact</element>
+                <source path="target/test-classes" fileName="/target/test-classes"></source>
+                <value>org.jqassistant.plugin:jqassistant-plantuml-report-plugin:test-jar:tests:2.1.0-SNAPSHOT</value>
+              </column>
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramResultConverterTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramResultConverterTest.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.plantumlreport.clazz.ClassDiagramResultConverterTest</value>
+              </column>
+              <column name="TestMethods">
+                <value>2</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="d6678dd247820ae37fd8bc3ae82a5cecbc282b4ab830a60d60e407b2a08670b0">
+              <column name="Artifact">
+                <element language="Generic">Artifact</element>
+                <source path="target/test-classes" fileName="/target/test-classes"></source>
+                <value>org.jqassistant.plugin:jqassistant-plantuml-report-plugin:test-jar:tests:2.1.0-SNAPSHOT</value>
+              </column>
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.plantumlreport.component.ComponentDiagramRendererTest</value>
+              </column>
+              <column name="TestMethods">
+                <value>3</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+            <row key="ecdef4cf7c85d42baa0d7612a4f95a4d6b93b38b5c29dde039b96ca3eaf51e6d">
+              <column name="Artifact">
+                <element language="Generic">Artifact</element>
+                <source path="target/test-classes" fileName="/target/test-classes"></source>
+                <value>org.jqassistant.plugin:jqassistant-plantuml-report-plugin:test-jar:tests:2.1.0-SNAPSHOT</value>
+              </column>
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/sequence/SequenceDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/sequence/SequenceDiagramRendererTest.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.plantumlreport.sequence.SequenceDiagramRendererTest</value>
+              </column>
+              <column name="TestMethods">
+                <value>2</value>
+              </column>
+              <status level="2">success</status>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>6</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>144</duration>
+        <providing-concept id="junit3:TestMethod">
+          <status level="2">success</status>
+        </providing-concept>
+        <providing-concept id="junit4:TestMethod">
+          <status level="2">success</status>
+        </providing-concept>
+        <providing-concept id="junit5:TestMethod">
+          <status level="2">success</status>
+        </providing-concept>
+        <providing-concept id="junit5:RepeatedTestMethod">
+          <status level="2">success</status>
+        </providing-concept>
+        <providing-concept id="junit5:ParameterizedTestMethod">
+          <status level="2">success</status>
+        </providing-concept>
+        <providing-concept id="junit5:TestTemplateMethod">
+          <status level="2">success</status>
+        </providing-concept>
+      </concept>
+      <concept id="junit5:NestedTestClass" abstract="false">
+        <description>Labels all nested test classes annotated with "@org.junit.jupiter.api.Nested",
+            independently from the number of tests contained in the method, with
+            "Junit5" and "Nested".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
+        </verificationResult>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>59</duration>
       </concept>
       <concept id="junit5:TestClass" abstract="false">
         <description>Labels all classes containing test methods with "Test" and "Junit5".</description>
@@ -376,95 +607,108 @@ labels them with "Test", "Repeated", and "Junit5".</description>
             <row key="70f2d529dd9acb30fcf53314f8a56402a65d901e13cb402de2740ecc26ff9637">
               <column name="TestClass">
                 <element language="Java">Type</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/RenderModeTest.java" fileName="/org/jqassistant/plugin/plantumlreport/RenderModeTest.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>org.jqassistant.plugin.plantumlreport.RenderModeTest</value>
               </column>
               <column name="TestMethods">
                 <value>void detect(), void smetana(), void elk(), void graphviz(), void unsupportedRenderer()</value>
               </column>
+              <status level="2">success</status>
             </row>
             <row key="3053222048494e5cf671f2a30c3c2e45fbb600b2adfc55e2a86c7f85570851b5">
               <column name="TestClass">
                 <element language="Java">Type</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/sequence/SequenceDiagramRendererTest.java">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/sequence/SequenceDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/sequence/SequenceDiagramRendererTest.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>org.jqassistant.plugin.plantumlreport.sequence.SequenceDiagramRendererTest</value>
               </column>
               <column name="TestMethods">
                 <value>void sequenceDiagramFromSequence(), void sequenceDiagramFromParticipantsAndMessages()</value>
               </column>
+              <status level="2">success</status>
             </row>
             <row key="16307a77cae6f2e924904dc02b1e293ca8c5d06c43f59a63d1187d4d893e12ba">
               <column name="TestClass">
                 <element language="Java">Type</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/component/ComponentDiagramRendererTest.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>org.jqassistant.plugin.plantumlreport.component.ComponentDiagramRendererTest</value>
               </column>
               <column name="TestMethods">
                 <value>void componentDiagram(), void componentDiagramInFolder(), void extraCharacters()</value>
               </column>
+              <status level="2">success</status>
             </row>
             <row key="05c3b4861bfd5ecb475f9ca46a8b496fc653408c9f4de005bf08863cc93d98fd">
               <column name="TestClass">
                 <element language="Java">Type</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/ImageRendererTest.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>org.jqassistant.plugin.plantumlreport.ImageRendererTest</value>
               </column>
               <column name="TestMethods">
                 <value>void renderDiagramAsSvg(), void renderDiagramAsPng(), void renderDiagramDefaultFormat(), void renderDiagramEmptyFormat(), void renderDiagramUnknownFormat()</value>
               </column>
+              <status level="2">success</status>
             </row>
             <row key="bd2fd8f0e1795e3612e61174dab9e21ab155da74dcf40b40e9577fc02f09b8c7">
               <column name="TestClass">
                 <element language="Java">Type</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramResultConverterTest.java">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramResultConverterTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramResultConverterTest.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>org.jqassistant.plugin.plantumlreport.clazz.ClassDiagramResultConverterTest</value>
               </column>
               <column name="TestMethods">
                 <value>void convert(), void convertIterable()</value>
               </column>
+              <status level="2">success</status>
             </row>
             <row key="9fb47324035355db6f664e0f63f6a141bd8b80790d100f9c47e51fa15511b66e">
               <column name="TestClass">
                 <element language="Java">Type</element>
-                <source fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
+                <source path="src/test/java/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java" fileName="/org/jqassistant/plugin/plantumlreport/clazz/ClassDiagramRendererTest.java">
+                  <parent path="target/test-classes" fileName="/target/test-classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="test-jar" version="2.1.0-SNAPSHOT" classifier="tests"></parent>
                 </source>
                 <value>org.jqassistant.plugin.plantumlreport.clazz.ClassDiagramRendererTest</value>
               </column>
               <column name="TestMethods">
                 <value>void packageMembers(), void classModifiers(), void fields(), void methods(), void abstractMethod(), void fieldAssociation(), void relations()</value>
               </column>
+              <status level="2">success</status>
             </row>
           </rows>
         </result>
         <verificationResult>
           <success>true</success>
           <rowCount>6</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="4">info</severity>
-        <duration>72</duration>
+        <duration>159</duration>
         <required-concept id="junit5:ParameterizedTestMethod">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
         <required-concept id="junit5:TestMethod">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
         <required-concept id="junit5:TestTemplateMethod">
-          <status>success</status>
+          <status level="2">success</status>
+        </required-concept>
+        <required-concept id="java:TestMethod">
+          <status level="2">success</status>
         </required-concept>
         <required-concept id="junit5:RepeatedTestMethod">
-          <status>success</status>
+          <status level="2">success</status>
+        </required-concept>
+        <required-concept id="junit5:NestedTestClass">
+          <status level="2">success</status>
         </required-concept>
       </concept>
       <concept id="jqassistant-plugin-test:IT" abstract="false">
@@ -472,12 +716,13 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         <verificationResult>
           <success>false</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="4">info</severity>
-        <duration>79</duration>
+        <duration>83</duration>
         <required-concept id="junit5:TestClass">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
       </concept>
       <constraint id="jqassistant-plugin-test:IntegrationTestClassSuffix">
@@ -485,26 +730,28 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         <verificationResult>
           <success>true</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="2">major</severity>
-        <duration>21</duration>
+        <duration>53</duration>
         <required-concept id="jqassistant-plugin-test:IT">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
       </constraint>
-      <duration>445</duration>
+      <duration>1155</duration>
     </group>
-    <group id="jqassistant-plugin-plugin:Default" date="2026-12-01T13:10:28">
+    <group id="jqassistant-plugin-plugin:Default" date="2026-12-11T07:29:53">
       <concept id="neo4j:Procedure" abstract="false">
         <description>Labels all types annotated with "@org.neo4j.procedure.Procedure" with `Neo4j` and `Procedure`.</description>
         <verificationResult>
           <success>false</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="4">info</severity>
-        <duration>38</duration>
+        <duration>53</duration>
       </concept>
       <concept id="jqassistant-plugin-plugin:PluginDescriptor" abstract="false">
         <description>Labels jQAssistant plugin descriptor files with `jQAssistant` and `PluginDescriptor`.</description>
@@ -514,29 +761,31 @@ labels them with "Test", "Repeated", and "Junit5".</description>
             <column>PluginDescriptor</column>
           </columns>
           <rows count="1">
-            <row key="ab48fb50173382a4bbd3d40d6c263b16cd81d48bd85c7ae3334197ae39f17a31">
+            <row key="6e220eaaa52a226fd0579f0e85a3ad66554947e3ea05feb2dc51ae3d8b4878c6">
               <column name="Artifact">
-                <element language="Generic">ArtifactFile</element>
-                <source fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT.jar"></source>
+                <element language="Generic">Artifact</element>
+                <source path="target/classes" fileName="/target/classes"></source>
                 <value>org.jqassistant.plugin:jqassistant-plantuml-report-plugin:jar:2.1.0-SNAPSHOT</value>
               </column>
               <column name="PluginDescriptor">
                 <element language="Generic">File</element>
-                <source fileName="/META-INF/jqassistant-plugin.xml">
-                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-plantuml-report-plugin/2.1.0-SNAPSHOT/jqassistant-plantuml-report-plugin-2.1.0-SNAPSHOT.jar" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="jar" version="2.1.0-SNAPSHOT"></parent>
+                <source path="target/classes/META-INF/jqassistant-plugin.xml" fileName="/META-INF/jqassistant-plugin.xml">
+                  <parent path="target/classes" fileName="/target/classes" group="org.jqassistant.plugin" name="jqassistant-plantuml-report-plugin" type="jar" version="2.1.0-SNAPSHOT"></parent>
                 </source>
-                <value>/META-INF/jqassistant-plugin.xml</value>
+                <value>target/classes/META-INF/jqassistant-plugin.xml</value>
               </column>
+              <status level="2">success</status>
             </row>
           </rows>
         </result>
         <verificationResult>
           <success>true</success>
           <rowCount>1</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="4">info</severity>
-        <duration>57</duration>
+        <duration>65</duration>
       </concept>
       <concept id="jqassistant-plugin-plugin:PluginRegistersProcedure" abstract="false">
         <description>Creates a `REGISTERS` relation between all procedure class elements of the jQAssistant plugin
@@ -544,12 +793,13 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         <verificationResult>
           <success>false</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="4">info</severity>
-        <duration>125</duration>
+        <duration>170</duration>
         <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
       </concept>
       <constraint id="jqassistant-plugin-plugin:Neo4jProceduresMustBeRegistered">
@@ -557,15 +807,16 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         <verificationResult>
           <success>true</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="2">major</severity>
-        <duration>34</duration>
+        <duration>53</duration>
         <required-concept id="neo4j:Procedure">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
         <required-concept id="jqassistant-plugin-plugin:PluginRegistersProcedure">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
       </constraint>
       <concept id="neo4j:UserFunction" abstract="false">
@@ -574,10 +825,11 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         <verificationResult>
           <success>false</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="4">info</severity>
-        <duration>32</duration>
+        <duration>49</duration>
       </concept>
       <concept id="jqassistant-plugin-plugin:PluginRegistersUserFunction" abstract="false">
         <description>Creates a `REGISTERS` relation between all function class elements of the jQAssistant plugin
@@ -585,12 +837,13 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         <verificationResult>
           <success>false</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="4">info</severity>
-        <duration>101</duration>
+        <duration>154</duration>
         <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
       </concept>
       <constraint id="jqassistant-plugin-plugin:Neo4jUserFunctionsMustBeRegistered">
@@ -598,15 +851,16 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         <verificationResult>
           <success>true</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="2">major</severity>
-        <duration>34</duration>
+        <duration>46</duration>
         <required-concept id="neo4j:UserFunction">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
         <required-concept id="jqassistant-plugin-plugin:PluginRegistersUserFunction">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
       </constraint>
       <constraint id="jqassistant-plugin-plugin:PluginDescriptorShouldProvideVersion">
@@ -614,17 +868,18 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         <verificationResult>
           <success>true</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="3">minor</severity>
-        <duration>121</duration>
+        <duration>140</duration>
         <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
       </constraint>
-      <duration>599</duration>
+      <duration>780</duration>
     </group>
-    <group id="jqassistant-plugin-package:Default" date="2026-12-01T13:10:28">
+    <group id="jqassistant-plugin-package:Default" date="2026-12-11T07:29:54">
       <concept id="java:GeneratedLombokType" abstract="false">
         <description>Labels types generated by Lombok as 'Generated' (requires 'lombok.addLombokGeneratedAnnotation=true' in 'lombok.config').</description>
         <result>
@@ -636,28 +891,31 @@ labels them with "Test", "Repeated", and "Junit5".</description>
               <column name="GeneratedTypes">
                 <value>1</value>
               </column>
+              <status level="2">success</status>
             </row>
           </rows>
         </result>
         <verificationResult>
           <success>true</success>
           <rowCount>1</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
-        <severity level="3">minor</severity>
-        <duration>52</duration>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
+        <duration>61</duration>
       </concept>
       <concept id="java:GeneratedType" abstract="false">
         <description>Reports the count of types labeled with `Generated`, grouped by containing artifact.</description>
         <verificationResult>
           <success>true</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
-        <severity level="3">minor</severity>
+        <status level="2">success</status>
+        <severity level="4">info</severity>
         <duration>1</duration>
         <providing-concept id="java:GeneratedLombokType">
-          <status>success</status>
+          <status level="2">success</status>
         </providing-concept>
       </concept>
       <constraint id="jqassistant-plugin-package:PackagesMustHaveGroupIdPrefix">
@@ -665,16 +923,17 @@ labels them with "Test", "Repeated", and "Junit5".</description>
         <verificationResult>
           <success>true</success>
           <rowCount>0</rowCount>
+          <hiddenRowCount>0</hiddenRowCount>
         </verificationResult>
-        <status>success</status>
+        <status level="2">success</status>
         <severity level="2">major</severity>
-        <duration>79</duration>
+        <duration>128</duration>
         <required-concept id="java:GeneratedType">
-          <status>success</status>
+          <status level="2">success</status>
         </required-concept>
       </constraint>
-      <duration>167</duration>
+      <duration>209</duration>
     </group>
-    <duration>169</duration>
+    <duration>211</duration>
   </group>
 </jqassistant-report>

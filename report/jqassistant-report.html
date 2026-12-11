@@ -4,7 +4,7 @@
         <title>jQAssistant Report</title>
     </head>
     <body>
-        <script type="text/javascript" xmlns:tns="http://schema.jqassistant.org/report/v2.9">
+        <script type="text/javascript" xmlns:tns="http://schema.jqassistant.org/report/v2.10">
             function getResultElement(id) {
                 return document.getElementById('resultOf' + id);
             }
@@ -55,7 +55,7 @@
                 font-family:'Open Sans', sans-serif;
                 line-height:1.5;
                 color:#3d3a37;
-                background-color:#FFFCF0
+                background-color:#FFFCF0;
                 overflow: auto;
                 width:80%
             }
@@ -68,18 +68,22 @@
                 margin: 0;
             }
 
+            h3 {
+                margin-bottom: 0;
+            }
+
+            h4 {
+                margin-bottom: 2px;
+            }
+
             h5 {
-            margin: 0;
+                margin: 0;
             }
 
             h6 {
                 color:#747270;
                 font-weight:normal;
                 margin: 0;
-                }
-
-            h3 {
-                margin-bottom: 0;
             }
 
             ul {
@@ -164,6 +168,13 @@
                 text-decoration:underline;
             }
 
+            .hidden-header {
+                cursor:pointer;
+                text-decoration:underline;
+                margin-right: 0;
+                display: inline;
+            }
+
             .result {
                 margin-bottom: 12px;
                 color:#3d3a37;
@@ -192,7 +203,7 @@
             jQAssistant Report - jQAssistant PlantUML Report Plugin</h1>
         <h5>
                         Timestamp:
-            <span class="timeStamp">2026-12-01T13:10:01.215Z</span>
+            <span class="timeStamp">2026-12-11T07:29:26.14Z</span>
         </h5>
         <div>
             <h3>Constraints</h3>
@@ -214,10 +225,12 @@
                     <summary class="success columns-grid">
                         <div>1</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="The groupId for jQAssistant plugin Maven projects must follow the pattern 'org.jqassistant.plugin.<project>'." class="rule-name">jqassistant-plugin-maven:GroupId</span>
                         </div>
@@ -231,10 +244,12 @@
                     <summary class="success columns-grid">
                         <div>2</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="All Maven projects must define the same groupId as the parent of the plugin project." class="rule-name">jqassistant-plugin-maven:MavenModulesMustUseParentGroupId</span>
                         </div>
@@ -256,10 +271,12 @@
                     <summary class="success columns-grid">
                         <div>3</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="At least one developer must be specified in the &quot;developers&quot; section of the parent pom.xml of a plugin project." class="rule-name">jqassistant-plugin-maven:ParentProjectMustDefineDeveloper</span>
                         </div>
@@ -281,10 +298,12 @@
                     <summary class="success columns-grid">
                         <div>4</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="A SCM section having both connection and developerConnection set to &quot;scm:git:https://github.com/jqassistant-plugin/_repository-name_&quot; must be specified in the parent pom.xml of a plugin project." class="rule-name">jqassistant-plugin-maven:ParentProjectMustDefineScmSection</span>
                         </div>
@@ -306,10 +325,12 @@
                     <summary class="success columns-grid">
                         <div>5</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="The project URL must be defined in the parent pom.xml of a plugin project." class="rule-name">jqassistant-plugin-maven:ParentProjectMustDefineUrl</span>
                         </div>
@@ -331,10 +352,12 @@
                     <summary class="success columns-grid">
                         <div>6</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="All package names used in a Maven project must start with the groupId." class="rule-name">jqassistant-plugin-package:PackagesMustHaveGroupIdPrefix</span>
                         </div>
@@ -356,10 +379,12 @@
                     <summary class="success columns-grid">
                         <div>7</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Types declaring Neo4j procedures must be registered." class="rule-name">jqassistant-plugin-plugin:Neo4jProceduresMustBeRegistered</span>
                         </div>
@@ -384,10 +409,12 @@
                     <summary class="success columns-grid">
                         <div>8</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Types declaring Neo4j user functions must be registered." class="rule-name">jqassistant-plugin-plugin:Neo4jUserFunctionsMustBeRegistered</span>
                         </div>
@@ -412,10 +439,12 @@
                     <summary class="success columns-grid">
                         <div>9</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>major</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="All integration test classes must have the name suffix &quot;IT&quot; for being executed using the Maven Failsafe Plugin." class="rule-name">jqassistant-plugin-test:IntegrationTestClassSuffix</span>
                         </div>
@@ -437,10 +466,12 @@
                     <summary class="success columns-grid">
                         <div>10</div>
                         <div>
-                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Violations Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>minor</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="The jQAssistant XML Plugin descriptor (&quot;/META-INF/jqassistant-plugin.xml&quot;) should provide a &quot;version&quot; attribute for its root element." class="rule-name">jqassistant-plugin-plugin:PluginDescriptorShouldProvideVersion</span>
                         </div>
@@ -481,10 +512,12 @@
                     <summary class="success columns-grid">
                         <div>1</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Creates a `REGISTERS` relation between all procedure class elements of the jQAssistant plugin
             descriptor to the matching Java type." class="rule-name">jqassistant-plugin-plugin:PluginRegistersProcedure</span>
@@ -508,10 +541,12 @@
                     <summary class="success columns-grid">
                         <div>2</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Creates a `REGISTERS` relation between all function class elements of the jQAssistant plugin
             descriptor to the matching Java type." class="rule-name">jqassistant-plugin-plugin:PluginRegistersUserFunction</span>
@@ -535,10 +570,12 @@
                     <summary class="success columns-grid">
                         <div>3</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Adds a label &quot;IntegrationTest&quot; to all non-abstract classes deriving from AbstractPluginIT or AbstractJavaPluginIT." class="rule-name">jqassistant-plugin-test:IT</span>
                         </div>
@@ -556,14 +593,106 @@
                         </table>
                     </div>
                 </details>
-                <details id="junit5:ParameterizedTestMethod" class="row-separator">
+                <details id="junit3:TestClass" class="row-separator">
                     <summary class="success columns-grid">
                         <div>4</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
+                        <div>
+                            <span title="Labels all non-abstract classes extending from junit.framework.TestCase &quot;Test&quot; and &quot;Junit3&quot;." class="rule-name">junit3:TestClass</span>
+                        </div>
+                    </summary>
+                    <div id="resultOfjunit3:TestClass" class="details-content" name="resultRow">
+                        <pre style="font-family:'Open Sans', sans-serif;">Labels all non-abstract classes extending from junit.framework.TestCase "Test" and "Junit3".</pre>
+                        <p> (no result)</p>
+                    </div>
+                </details>
+                <details id="junit3:TestMethod" class="row-separator">
+                    <summary class="success columns-grid">
+                        <div>5</div>
+                        <div>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
+                        </div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
+                        <div>
+                            <span title="Labels all test methods declared by a test class with &quot;Test&quot; and &quot;Junit3&quot;." class="rule-name">junit3:TestMethod</span>
+                        </div>
+                    </summary>
+                    <div id="resultOfjunit3:TestMethod" class="details-content" name="resultRow">
+                        <pre style="font-family:'Open Sans', sans-serif;">Labels all test methods declared by a test class with "Test" and "Junit3".</pre>
+                        <p> (no result)</p>
+                        <table>
+                            <tr>
+                                <th>Required Concept</th><th>Status</th>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit3:TestClass')">junit3:TestClass</span></td><td><span class="success">success</span></td>
+                            </tr>
+                        </table>
+                    </div>
+                </details>
+                <details id="junit4:TestMethod" class="row-separator">
+                    <summary class="success columns-grid">
+                        <div>6</div>
+                        <div>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
+                        </div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
+                        <div>
+                            <span title="Finds all test methods (i.e. annotated with &quot;@org.junit.Test&quot;) and labels them with &quot;Test&quot; and
+            &quot;Junit4&quot;." class="rule-name">junit4:TestMethod</span>
+                        </div>
+                    </summary>
+                    <div id="resultOfjunit4:TestMethod" class="details-content" name="resultRow">
+                        <pre style="font-family:'Open Sans', sans-serif;">Finds all test methods (i.e. annotated with "@org.junit.Test") and labels them with "Test" and
+            "Junit4".</pre>
+                        <p> (no result)</p>
+                    </div>
+                </details>
+                <details id="junit5:NestedTestClass" class="row-separator">
+                    <summary class="success columns-grid">
+                        <div>7</div>
+                        <div>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
+                        </div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
+                        <div>
+                            <span title="Labels all nested test classes annotated with &quot;@org.junit.jupiter.api.Nested&quot;,
+            independently from the number of tests contained in the method, with
+            &quot;Junit5&quot; and &quot;Nested&quot;." class="rule-name">junit5:NestedTestClass</span>
+                        </div>
+                    </summary>
+                    <div id="resultOfjunit5:NestedTestClass" class="details-content" name="resultRow">
+                        <pre style="font-family:'Open Sans', sans-serif;">Labels all nested test classes annotated with "@org.junit.jupiter.api.Nested",
+            independently from the number of tests contained in the method, with
+            "Junit5" and "Nested".</pre>
+                        <p> (no result)</p>
+                    </div>
+                </details>
+                <details id="junit5:ParameterizedTestMethod" class="row-separator">
+                    <summary class="success columns-grid">
+                        <div>8</div>
+                        <div>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
+                        </div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Finds all test methods (i.e. annotated with &quot;@org.junit.jupiter.api.ParameterizedTest&quot;) and
 labels them with &quot;Test&quot;, &quot;Parameterized&quot;, and &quot;Junit5&quot;." class="rule-name">junit5:ParameterizedTestMethod</span>
@@ -577,12 +706,14 @@ labels them with "Test", "Parameterized", and "Junit5".</pre>
                 </details>
                 <details id="junit5:RepeatedTestMethod" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>5</div>
+                        <div>9</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Finds all test methods (i.e. annotated with &quot;@org.junit.jupiter.api.RepeatedTest&quot;) and
 labels them with &quot;Test&quot;, &quot;Repeated&quot;, and &quot;Junit5&quot;." class="rule-name">junit5:RepeatedTestMethod</span>
@@ -596,12 +727,14 @@ labels them with "Test", "Repeated", and "Junit5".</pre>
                 </details>
                 <details id="junit5:TestTemplateMethod" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>6</div>
+                        <div>10</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels all methods annotated by &quot;@org.junit.jupiter.api.TestTemplate&quot;
 with &quot;Junit5&quot;, &quot;Test&quot; and &quot;Template&quot;." class="rule-name">junit5:TestTemplateMethod</span>
@@ -615,12 +748,14 @@ with "Junit5", "Test" and "Template".</pre>
                 </details>
                 <details id="neo4j:Procedure" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>7</div>
+                        <div>11</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels all types annotated with &quot;@org.neo4j.procedure.Procedure&quot; with `Neo4j` and `Procedure`." class="rule-name">neo4j:Procedure</span>
                         </div>
@@ -632,12 +767,14 @@ with "Junit5", "Test" and "Template".</pre>
                 </details>
                 <details id="neo4j:UserFunction" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>8</div>
+                        <div>12</div>
                         <div>
-                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="No Matches Found">&#127783;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>0</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels all types annotated with &quot;@org.neo4j.procedure.UserFunction&quot; with `Neo4j` and
             `UserFunction`." class="rule-name">neo4j:UserFunction</span>
@@ -651,12 +788,14 @@ with "Junit5", "Test" and "Template".</pre>
                 </details>
                 <details id="java:GeneratedLombokType" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>9</div>
+                        <div>13</div>
                         <div>
-                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
-                        <div>minor</div>
-                        <div>1</div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">1&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels types generated by Lombok as 'Generated' (requires 'lombok.addLombokGeneratedAnnotation=true' in 'lombok.config')." class="rule-name">java:GeneratedLombokType</span>
                         </div>
@@ -669,20 +808,23 @@ with "Junit5", "Test" and "Template".</pre>
                                     <th>GeneratedTypes</th>
                                 </tr>
                                 <tr>
-                                    <td>1</td>
+                                    <td style="background-color:#f0ecdf;">1</td>
                                 </tr>
                             </table>
+                            <p></p>
                         </div>
                     </div>
                 </details>
                 <details id="java:GeneratedType" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>10</div>
+                        <div>14</div>
                         <div>
-                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
-                        <div>minor</div>
-                        <div>0</div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">0&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Reports the count of types labeled with `Generated`, grouped by containing artifact." class="rule-name">java:GeneratedType</span>
                         </div>
@@ -700,14 +842,83 @@ with "Junit5", "Test" and "Template".</pre>
                         </table>
                     </div>
                 </details>
-                <details id="jqassistant-plugin-maven:ParentProject" class="row-separator">
+                <details id="java:TestMethod" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>11</div>
+                        <div>15</div>
                         <div>
-                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>1</div>
+                        <div>
+                            <span title="Row Count">6&nbsp;</span>
+                        </div>
+                        <div>
+                            <span title="Java methods labeled with `Test` are considered to represent test methods (e.g. for unit or integration tests)." class="rule-name">java:TestMethod</span>
+                        </div>
+                    </summary>
+                    <div id="resultOfjava:TestMethod" class="details-content" name="resultRow">
+                        <pre style="font-family:'Open Sans', sans-serif;">Java methods labeled with `Test` are considered to represent test methods (e.g. for unit or integration tests).</pre>
+                        <div class="result">
+                            <table>
+                                <tr>
+                                    <th>Artifact</th><th>TestClass</th><th>TestMethods</th>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-plantuml-report-plugin:test-jar:tests:2.1.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.plantumlreport.ImageRendererTest</td><td style="background-color:#f0ecdf;">5</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-plantuml-report-plugin:test-jar:tests:2.1.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.plantumlreport.RenderModeTest</td><td style="background-color:#f0ecdf;">5</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-plantuml-report-plugin:test-jar:tests:2.1.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.plantumlreport.clazz.ClassDiagramRendererTest</td><td style="background-color:#f0ecdf;">7</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-plantuml-report-plugin:test-jar:tests:2.1.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.plantumlreport.clazz.ClassDiagramResultConverterTest</td><td style="background-color:#f0ecdf;">2</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-plantuml-report-plugin:test-jar:tests:2.1.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.plantumlreport.component.ComponentDiagramRendererTest</td><td style="background-color:#f0ecdf;">3</td>
+                                </tr>
+                                <tr>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-plantuml-report-plugin:test-jar:tests:2.1.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">org.jqassistant.plugin.plantumlreport.sequence.SequenceDiagramRendererTest</td><td style="background-color:#f0ecdf;">2</td>
+                                </tr>
+                            </table>
+                            <p></p>
+                        </div>
+                        <table>
+                            <tr>
+                                <th>Providing Concept</th><th>Status</th>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit3:TestMethod')">junit3:TestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit4:TestMethod')">junit4:TestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit5:TestMethod')">junit5:TestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit5:RepeatedTestMethod')">junit5:RepeatedTestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit5:ParameterizedTestMethod')">junit5:ParameterizedTestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit5:TestTemplateMethod')">junit5:TestTemplateMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                        </table>
+                    </div>
+                </details>
+                <details id="jqassistant-plugin-maven:ParentProject" class="row-separator">
+                    <summary class="success columns-grid">
+                        <div>16</div>
+                        <div>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
+                        </div>
+                        <div>info</div>
+                        <div>
+                            <span title="Row Count">1&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels all Maven projects which declare &quot;org.jqassistant.plugin:parent&quot; as parent module with &quot;Parent&quot;." class="rule-name">jqassistant-plugin-maven:ParentProject</span>
                         </div>
@@ -720,20 +931,23 @@ with "Junit5", "Test" and "Template".</pre>
                                     <th>parent</th>
                                 </tr>
                                 <tr>
-                                    <td>jQAssistant PlantUML Report Plugin</td>
+                                    <td style="background-color:#f0ecdf;">jQAssistant PlantUML Report Plugin</td>
                                 </tr>
                             </table>
+                            <p></p>
                         </div>
                     </div>
                 </details>
                 <details id="jqassistant-plugin-plugin:PluginDescriptor" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>12</div>
+                        <div>17</div>
                         <div>
-                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>1</div>
+                        <div>
+                            <span title="Row Count">1&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels jQAssistant plugin descriptor files with `jQAssistant` and `PluginDescriptor`." class="rule-name">jqassistant-plugin-plugin:PluginDescriptor</span>
                         </div>
@@ -746,20 +960,23 @@ with "Junit5", "Test" and "Template".</pre>
                                     <th>Artifact</th><th>PluginDescriptor</th>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin:jqassistant-plantuml-report-plugin:jar:2.1.0-SNAPSHOT</td><td>/META-INF/jqassistant-plugin.xml</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin:jqassistant-plantuml-report-plugin:jar:2.1.0-SNAPSHOT</td><td style="background-color:#f0ecdf;">target/classes/META-INF/jqassistant-plugin.xml</td>
                                 </tr>
                             </table>
+                            <p></p>
                         </div>
                     </div>
                 </details>
                 <details id="junit5:TestClass" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>13</div>
+                        <div>18</div>
                         <div>
-                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>6</div>
+                        <div>
+                            <span title="Row Count">6&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Labels all classes containing test methods with &quot;Test&quot; and &quot;Junit5&quot;." class="rule-name">junit5:TestClass</span>
                         </div>
@@ -772,24 +989,25 @@ with "Junit5", "Test" and "Template".</pre>
                                     <th>TestClass</th><th>TestMethods</th>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.plantumlreport.RenderModeTest</td><td>void detect(), void smetana(), void elk(), void graphviz(), void unsupportedRenderer()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.plantumlreport.RenderModeTest</td><td style="background-color:#f0ecdf;">void detect(), void smetana(), void elk(), void graphviz(), void unsupportedRenderer()</td>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.plantumlreport.sequence.SequenceDiagramRendererTest</td><td>void sequenceDiagramFromSequence(), void sequenceDiagramFromParticipantsAndMessages()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.plantumlreport.sequence.SequenceDiagramRendererTest</td><td style="background-color:#f0ecdf;">void sequenceDiagramFromSequence(), void sequenceDiagramFromParticipantsAndMessages()</td>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.plantumlreport.component.ComponentDiagramRendererTest</td><td>void componentDiagram(), void componentDiagramInFolder(), void extraCharacters()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.plantumlreport.component.ComponentDiagramRendererTest</td><td style="background-color:#f0ecdf;">void componentDiagram(), void componentDiagramInFolder(), void extraCharacters()</td>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.plantumlreport.ImageRendererTest</td><td>void renderDiagramAsSvg(), void renderDiagramAsPng(), void renderDiagramDefaultFormat(), void renderDiagramEmptyFormat(), void renderDiagramUnknownFormat()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.plantumlreport.ImageRendererTest</td><td style="background-color:#f0ecdf;">void renderDiagramAsSvg(), void renderDiagramAsPng(), void renderDiagramDefaultFormat(), void renderDiagramEmptyFormat(), void renderDiagramUnknownFormat()</td>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.plantumlreport.clazz.ClassDiagramResultConverterTest</td><td>void convert(), void convertIterable()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.plantumlreport.clazz.ClassDiagramResultConverterTest</td><td style="background-color:#f0ecdf;">void convert(), void convertIterable()</td>
                                 </tr>
                                 <tr>
-                                    <td>org.jqassistant.plugin.plantumlreport.clazz.ClassDiagramRendererTest</td><td>void packageMembers(), void classModifiers(), void fields(), void methods(), void abstractMethod(), void fieldAssociation(), void relations()</td>
+                                    <td style="background-color:#f0ecdf;">org.jqassistant.plugin.plantumlreport.clazz.ClassDiagramRendererTest</td><td style="background-color:#f0ecdf;">void packageMembers(), void classModifiers(), void fields(), void methods(), void abstractMethod(), void fieldAssociation(), void relations()</td>
                                 </tr>
                             </table>
+                            <p></p>
                         </div>
                         <table>
                             <tr>
@@ -805,19 +1023,27 @@ with "Junit5", "Test" and "Template".</pre>
                                 <td><span class="rule-name" onclick="javascript:showResult('junit5:TestTemplateMethod')">junit5:TestTemplateMethod</span></td><td><span class="success">success</span></td>
                             </tr>
                             <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('java:TestMethod')">java:TestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
                                 <td><span class="rule-name" onclick="javascript:showResult('junit5:RepeatedTestMethod')">junit5:RepeatedTestMethod</span></td><td><span class="success">success</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="rule-name" onclick="javascript:showResult('junit5:NestedTestClass')">junit5:NestedTestClass</span></td><td><span class="success">success</span></td>
                             </tr>
                         </table>
                     </div>
                 </details>
                 <details id="junit5:TestMethod" class="row-separator">
                     <summary class="success columns-grid">
-                        <div>14</div>
+                        <div>19</div>
                         <div>
-                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;</span>
+                            <span title="Matches Found">&#9728;&nbsp;</span><span title="Success (Result evaluation according to warn-on-severity/fail-on-severity thresholds)">&#10004;&nbsp;</span>
                         </div>
                         <div>info</div>
-                        <div>24</div>
+                        <div>
+                            <span title="Row Count">24&nbsp;</span>
+                        </div>
                         <div>
                             <span title="Finds all test methods (i.e. annotated with &quot;@org.junit.jupiter.api.Test&quot;) and
 labels them with &quot;Test&quot; and &quot;Junit5&quot;." class="rule-name">junit5:TestMethod</span>
@@ -832,78 +1058,79 @@ labels them with "Test" and "Junit5".</pre>
                                     <th>Test</th>
                                 </tr>
                                 <tr>
-                                    <td>void methods()</td>
+                                    <td style="background-color:#f0ecdf;">void renderDiagramAsPng()</td>
                                 </tr>
                                 <tr>
-                                    <td>void extraCharacters()</td>
+                                    <td style="background-color:#f0ecdf;">void smetana()</td>
                                 </tr>
                                 <tr>
-                                    <td>void renderDiagramEmptyFormat()</td>
+                                    <td style="background-color:#f0ecdf;">void convertIterable()</td>
                                 </tr>
                                 <tr>
-                                    <td>void renderDiagramAsPng()</td>
+                                    <td style="background-color:#f0ecdf;">void detect()</td>
                                 </tr>
                                 <tr>
-                                    <td>void renderDiagramUnknownFormat()</td>
+                                    <td style="background-color:#f0ecdf;">void relations()</td>
                                 </tr>
                                 <tr>
-                                    <td>void fieldAssociation()</td>
+                                    <td style="background-color:#f0ecdf;">void renderDiagramDefaultFormat()</td>
                                 </tr>
                                 <tr>
-                                    <td>void packageMembers()</td>
+                                    <td style="background-color:#f0ecdf;">void abstractMethod()</td>
                                 </tr>
                                 <tr>
-                                    <td>void convert()</td>
+                                    <td style="background-color:#f0ecdf;">void renderDiagramEmptyFormat()</td>
                                 </tr>
                                 <tr>
-                                    <td>void unsupportedRenderer()</td>
+                                    <td style="background-color:#f0ecdf;">void graphviz()</td>
                                 </tr>
                                 <tr>
-                                    <td>void sequenceDiagramFromSequence()</td>
+                                    <td style="background-color:#f0ecdf;">void packageMembers()</td>
                                 </tr>
                                 <tr>
-                                    <td>void smetana()</td>
+                                    <td style="background-color:#f0ecdf;">void componentDiagram()</td>
                                 </tr>
                                 <tr>
-                                    <td>void convertIterable()</td>
+                                    <td style="background-color:#f0ecdf;">void sequenceDiagramFromParticipantsAndMessages()</td>
                                 </tr>
                                 <tr>
-                                    <td>void detect()</td>
+                                    <td style="background-color:#f0ecdf;">void extraCharacters()</td>
                                 </tr>
                                 <tr>
-                                    <td>void elk()</td>
+                                    <td style="background-color:#f0ecdf;">void renderDiagramAsSvg()</td>
                                 </tr>
                                 <tr>
-                                    <td>void classModifiers()</td>
+                                    <td style="background-color:#f0ecdf;">void elk()</td>
                                 </tr>
                                 <tr>
-                                    <td>void sequenceDiagramFromParticipantsAndMessages()</td>
+                                    <td style="background-color:#f0ecdf;">void convert()</td>
                                 </tr>
                                 <tr>
-                                    <td>void graphviz()</td>
+                                    <td style="background-color:#f0ecdf;">void methods()</td>
                                 </tr>
                                 <tr>
-                                    <td>void relations()</td>
+                                    <td style="background-color:#f0ecdf;">void fields()</td>
                                 </tr>
                                 <tr>
-                                    <td>void componentDiagramInFolder()</td>
+                                    <td style="background-color:#f0ecdf;">void renderDiagramUnknownFormat()</td>
                                 </tr>
                                 <tr>
-                                    <td>void fields()</td>
+                                    <td style="background-color:#f0ecdf;">void componentDiagramInFolder()</td>
                                 </tr>
                                 <tr>
-                                    <td>void componentDiagram()</td>
+                                    <td style="background-color:#f0ecdf;">void unsupportedRenderer()</td>
                                 </tr>
                                 <tr>
-                                    <td>void abstractMethod()</td>
+                                    <td style="background-color:#f0ecdf;">void classModifiers()</td>
                                 </tr>
                                 <tr>
-                                    <td>void renderDiagramDefaultFormat()</td>
+                                    <td style="background-color:#f0ecdf;">void fieldAssociation()</td>
                                 </tr>
                                 <tr>
-                                    <td>void renderDiagramAsSvg()</td>
+                                    <td style="background-color:#f0ecdf;">void sequenceDiagramFromSequence()</td>
                                 </tr>
                             </table>
+                            <p></p>
                         </div>
                     </div>
                 </details>
